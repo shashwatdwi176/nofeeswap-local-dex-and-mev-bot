@@ -1,0 +1,10 @@
+{
+    "name": "nofeeswap-local-setup",
+    "version": "1.0.0",
+    "description": "Local blockchain and contract deployment for NoFeeSwap",
+    "scripts": {
+        "start-blockchain": "/home/shashwatdwi176/.foundry/bin/anvil --no-mining --order fifo",
+        "deploy-contracts": "export $(grep -v '^#' .env | xargs) && /home/shashwatdwi176/.foundry/bin/forge script contracts/scripts/Deploy.s.sol:DeployScript --rpc-url $RPC_URL --broadcast --private-key $PRIVATE_KEY",
+        "copy-abis": "mkdir -p contracts/abis && cp out/Nofeeswap.sol/Nofeeswap.json contracts/abis/ && cp out/Operator.sol/Operator.json contracts/abis/ && cp out/MockERC20.sol/MockERC20.json contracts/abis/"
+    }
+}

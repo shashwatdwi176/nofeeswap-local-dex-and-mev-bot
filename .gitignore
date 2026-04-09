@@ -1,0 +1,131 @@
+# =========================
+
+# Node.js / General
+
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+
+logs
+*.log
+
+# Runtime data
+
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.local
+.env.*.local
+
+# Keep example env
+
+!.env.example
+
+# =========================
+
+# Build Outputs
+
+# =========================
+
+dist/
+build/
+.out/
+.next/
+.cache/
+coverage/
+
+# =========================
+
+# TypeScript
+
+# =========================
+
+*.tsbuildinfo
+
+# =========================
+
+# React (Vite)
+
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# =========================
+
+# Bot (Node.js)
+
+# =========================
+
+bot/node_modules/
+bot/dist/
+
+# =========================
+
+# Contracts (Foundry)
+
+# =========================
+
+contracts/lib/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/artifacts/
+contracts/typechain/
+contracts/node_modules/
+
+# Foundry specific
+
+foundry.toml.lock
+
+# =========================
+
+# ABI / Deployment Safety
+
+# =========================
+
+
+# =========================
+
+# Editor / IDE
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.tgz
+*.tar.gz
+*.zip
